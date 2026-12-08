@@ -12,7 +12,7 @@ const IABSPage = () => {
       <div className="max-w-7xl mx-auto">
         <div className="mb-12 text-center">
           <h1 className="text-4xl font-black text-white uppercase italic tracking-tighter mb-4">Brokerage Disclosure</h1>
-          <p className="text-slate-400 uppercase tracking-[0.3em] text-[10px]">Texas Real Estate Commission // IABS 1-0</p>
+          <p className="text-sm text-slate-300">Texas Real Estate Commission · IABS 1-2</p>
         </div>
         <IABSForm />
       </div>
