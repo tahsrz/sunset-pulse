@@ -119,6 +119,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
+      # The production build exhausted Node's roughly 2 GB default heap before tests started.
+      NODE_OPTIONS: '--max-old-space-size=4096'
       NEXT_PUBLIC_MOCK_MODE: 'true'
       NEXT_PUBLIC_ROOT_DOMAIN: localhost
       NEXT_PUBLIC_SUPABASE_URL: https://example.supabase.co
