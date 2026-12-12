@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "preparedAt": "2026-12-11",
+  "base": {
+    "branch": "main",
+    "commit": "6c5a88db58c2d47ff9a8aa832a4cb319c49696fe"
+  },
+  "target": {
+    "proposedAppPath": "apps/personal-pulse",
+    "proposedVercelProject": "sunset-pulse-personal",
+    "hostname": "sunsetpulse.app as the personal site; preserve www.sunsetpulse.app as its alias/redirect",
+    "hostnameDecisionDate": "2026-12-11",
+    "personalHostCutover": "pending production review; do not change DNS or Vercel domain attachments yet",
+    "buildBoundary": "standalone package/build context; no imports or environment inheritance from apps/pulse",
+    "implementationState": "static landing and local chess route implemented; typecheck/build passed; not deployed",
+    "routingIsolation": "separate origin; no Vercel Microfrontends group, proxy, rewrite, or shared-domain routing to commercial service"
+  },
+  "ownerDecision": {
+    "date": "2026-12-11",
+    "decision": "Taz confirms the intended Vercel Hobby deployment is genuinely personal and unrelated to real-estate business. Commercial/realtor activity will use a different system. Exclude MLS access and other private business capabilities from the personal build.",
+    "personalHostname": "Keep sunsetpulse.app and www.sunsetpulse.app for the personal-only site; current observed behavior redirects apex to www.",
+    "preserve": "Keep commercial source, history, data, legal records, and credentials in their current controlled locations; do not copy them into the personal project or delete them as part of this separation.",
+    "productionChange": "Not applied. Vercel project-wide pause was rejected because it would take unrelated shared routes, wildcard domains and APIs offline.",
+    "isolationDecision": "Replace the mixed deployment with the standalone personal static app only after its route allowlist and browser acceptance pass. Do not deploy the commercial microservice as part of the Hobby project.",
+    "productionBoundary": "Existing mixed project remains online until personal static acceptance, business-domain/legal-link disposition, and deployed job/data reconciliation are approved. The personal project must not inherit the old project's domains, environment groups, stores, or schedules.",
+    "serviceBoundaryPlan": "docs/COMMERCIAL_SERVICE_BOUNDARY_PLAN_2026-12-10.md",
+    "commercialBoundaryManifest": "docs/commercial-service-boundary-2026-12-10.json"
+  },
+  "policy": {
+    "mode": "deny-by-default",
+    "approvedDeploymentRoutes": [
+      "/",
+      "/play/chess"
+    ],
+    "personalUseOnly": true,
+    "noMlsAccess": true,
+    "noPrivateBusinessData": true,
+    "noRealEstateLeadOrTransactionWorkflow": true,
+    "noApiRoutes": true,
+    "noAuthRoutes": true,
+    "noWebhooks": true,
+    "noCronJobs": true,
+    "noTenantWildcardRouting": true,
+    "noProductionCredentials": true,
+    "noSharedCommercialDataStores": true
+  },
+  "candidateSourcesForManualPortOnly": [
+    {
+      "path": "/play-jamie/tetris",
+      "source": "apps/pulse/app/play-jamie/tetris/page.tsx",
+      "status": "not-approved"
+    },
+    {
+      "path": "/play-jamie/poker",
+      "source": "apps/pulse/app/play-jamie/poker/page.tsx",
+      "status": "not-approved"
+    },
+    {
+      "path": "/play-jamie/volley",
+      "source": "apps/pulse/app/play-jamie/volley/page.tsx",
+      "status": "not-approved"
+    },
+    {
+      "path": "/play-jamie/crash-bash",
+      "source": "apps/pulse/app/play-jamie/crash-bash/page.tsx",
+      "status": "not-approved"
+    },
+    {
+      "path": "/beach-volleyball",
+      "source": "apps/pulse/app/beach-volleyball/page.tsx",
+      "status": "not-approved"
+    }
+  ],
+  "excludedRouteFamilies": [
+    "/api/**",
+    "/auth/**",
+    "/admin/**",
+    "/sites/[site]/**",
+    "/seller-plan/**",
+    "/seller-*",
+    "/buyer-*",
+    "/properties/**",
+    "/listings/**",
+    "/idx/**",
+    "/valuation/**",
+    "/contracts/**",
+    "/sign/**",
+    "/schedule/**",
+    "/scheduling/**",
+    "/planner/**",
+    "/today",
+    "/workspaces/**",
+    "/vibes/**",
+    "/jamie-*",
+    "/sunset-chat/**",
+    "/messages/**",
+    "/scan-studio",
+    "/spatial-lab/**",
+    "/grill/**",
+    "/cart",
+    "/checkout/**",
+    "/orders/**",
+    "/verifone/**",
+    "/tah/**",
+    "/news/tah",
+    "/worldoftah",
+    "/storytime/**",
+    "/scythe",
+    "/abidan/**",
+    "/atlas",
+    "/explorer",
+    "/sprints",
+    "/business",
+    "/investors",
+    "/iabs",
+    "/compliance/**",
+    "/play/**"
+  ],
+  "excludedJobs": [
+    "/api/billing/grace-expiry/cron",
+    "/api/notifications/high-intent/cron",
+    "/api/admin/profit/baseline/cron",
+    "/api/admin/profit/checkpoints/cron",
+    "/api/admin/agent-leads/cma-retention/cron",
+    "/api/atlas/processes/health",
+    "/api/tenancy/domain-projection/cron",
+    "/api/admin/automations/hotlist-email/cron",
+    "/api/admin/automations/hotlist-email/worker",
+    "/api/admin/scan-upload-maintenance/cron"
+  ],
+  "excludedHostRouting": [
+    "*.sunsetpulse.app",
+    "sunset-pulse.vercel.app"
+  ],
+  "retainedPersonalHostnames": [
+    "sunsetpulse.app",
+    "www.sunsetpulse.app"
+  ],
+  "excludedCredentialAndStoreFamilies": [
+    "Supabase Postgres/Auth/Storage: SUPABASE_* and NEXT_PUBLIC_SUPABASE_*",
+    "MongoDB/Mongoose: MONGODB_URI",
+    "Prisma/PostgreSQL: DATABASE_URL and project connection settings",
+    "OpenRESync/raw MLS stores",
+    "PowerSync",
+    "Stripe: STRIPE_*",
+    "Resend: RESEND_*",
+    "Telnyx: TELNYX_*",
+    "Verifone/POS",
+    "Google OAuth and generative AI",
+    "OpenAI/Anthropic/Groq/other model providers",
+    "Langfuse/TensorZero/OpenTelemetry export",
+    "Mapbox/Cloudinary/ATTOM/MLS keys",
+    "Vercel production env groups/tokens",
+    "Telegram and other commercial webhooks"
+  ],
+  "readinessGate": "Only the two individually listed personal static routes are approved for a separate build. Approval does not authorize deployment, domain attachment, or downgrade. Existing production business routes, domains, jobs, stores, credentials, and legal links must be reconciled first.",
+  "verification": {
+    "typecheck": "passed",
+    "productionStaticBuild": "independently passed on 2026-12-12 after fresh npm ci for /, /play/chess and /_not-found with declared Next 15.5.29, React/React DOM 19.0.0 and scoped PostCSS 8.5.26; 24 exported files verified; production audit passed with zero findings",
+    "browserAcceptance": "independently passed on 2026-12-12 at 390x844 and 1440x900: homepage, keyboard a2-a3, reset, no overflow or page errors, no external requests; business paths returned 404 on the local static host; no production deployment",
+    "tests": "33 personal guard regressions passed; 95 affected mixed-app tests passed, including 55 seller-pause assertions",
+    "preflight": "passed; two approved routes, resolved first-party imports checked, all route handlers rejected; complete static artifact inventory enforced",
+    "verificationDate": "2026-12-12",
+    "limitations": "Local verification used a fresh npm ci and dependency audit on Node 23.3.0. The new Node 24 GitHub Actions job must still pass on the review commit. Local static-host checks are not Vercel deployment acceptance. The separate legacy root dependency audit has nine findings and is not resolved by the standalone package patch."
+  },
+  "implementedRoutes": [
+    {
+      "path": "/",
+      "source": "apps/personal-pulse/app/page.tsx",
+      "status": "browser-accepted; deployment-route-approved",
+      "originalSource": "new personal-only landing page",
+      "reviewNotes": "Local browser review confirmed the personal build-boundary landing page. No Realtor, MLS, lead, client, listing, provider, or private business workflow."
+    },
+    {
+      "path": "/play/chess",
+      "source": "apps/personal-pulse/app/play/chess",
+      "status": "browser-and-keyboard-accepted; deployment-route-approved",
+      "originalSource": "/play-jamie/chess",
+      "reviewNotes": "Local browser review confirmed board and controls. Keyboard Enter moved the white pawn a2-a3; move list updated. Uses chess.js and local logic only; no AI provider or server persistence."
+    }
+  ]
+}

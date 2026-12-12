@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "source": "apps/pulse/vercel.json",
+  "sourceCommit": "6c5a88db58c2d47ff9a8aa832a4cb319c49696fe",
+  "baseCronCount": 9,
+  "workingTreeCronCount": 10,
+  "deploymentState": "unverified; local source only; not deployed",
+  "jobs": [
+    {"path":"/api/billing/grace-expiry/cron","schedule":"0 12 * * *","classification":"commercial","destination":"commercial billing host or explicit closure","pendingWorkCheck":"subscriptions and due expiries"},
+    {"path":"/api/notifications/high-intent/cron","schedule":"*/5 * * * *","classification":"commercial","destination":"verified CRM task/notification or commercial worker","pendingWorkCheck":"leads, delivery receipts and opt-outs"},
+    {"path":"/api/admin/profit/baseline/cron","schedule":"15 12 * * *","classification":"commercial","destination":"archive or commercial reporting","pendingWorkCheck":"baseline snapshots and audit evidence"},
+    {"path":"/api/admin/profit/checkpoints/cron","schedule":"30 12 * * *","classification":"commercial","destination":"retain shadow evidence or retire after review","pendingWorkCheck":"checkpoint history"},
+    {"path":"/api/admin/agent-leads/cma-retention/cron","schedule":"0 12 * * *","classification":"commercial","destination":"complete or transfer retention duty","pendingWorkCheck":"CMA records and deletion receipts"},
+    {"path":"/api/atlas/processes/health","schedule":"0 * * * *","classification":"unknown/shared","destination":"identify monitored process then move or stop","pendingWorkCheck":"process owner and state"},
+    {"path":"/api/tenancy/domain-projection/cron","schedule":"*/5 * * * *","classification":"commercial/tenant","destination":"commercial tenant host","pendingWorkCheck":"domain projection queue and ownership"},
+    {"path":"/api/admin/automations/hotlist-email/cron","schedule":"0 * * * *","classification":"commercial","destination":"approved CRM or commercial worker","pendingWorkCheck":"scheduled outreach and consent"},
+    {"path":"/api/admin/automations/hotlist-email/worker","schedule":"*/5 * * * *","classification":"commercial workflow processing only","destination":"approved CRM or commercial worker","pendingWorkCheck":"workflow queue leases and delivery receipts"},
+    {"path":"/api/admin/scan-upload-maintenance/cron","schedule":"*/5 * * * *","classification":"shared scan/storage maintenance","destination":"shared-research operations service or another approved shared host","pendingWorkCheck":"scan-upload reservations and storage inspection state"}
+  ],
+  "personalTargetPolicy": "Never copy these entries into the personal deployment."
+}

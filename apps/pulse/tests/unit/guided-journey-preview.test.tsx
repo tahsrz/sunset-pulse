@@ -1,10 +1,12 @@
-import {afterEach,expect,it,vi} from 'vitest';
+import {afterEach,beforeEach,expect,it,vi} from 'vitest';
 import {renderToStaticMarkup} from 'react-dom/server';
 import Preview from '@/app/seller-plan/preview/page';
 import Start from '@/app/seller-plan/start/page';
 import {isLightweightGlobalSurface,isMinimalChromeSurface} from '@/lib/navigation/focusedSurfaces';
 vi.mock('next/navigation',()=>({notFound:()=>{throw new Error('NOT_FOUND');}}));
 vi.mock('server-only',()=>({}));
+// Open-intake behaviour; the closed state is covered in seller-intake-pause.test.ts.
+beforeEach(()=>vi.stubEnv('PULSE_PUBLIC_SELLER_INTAKE_ENABLED','true'));
 afterEach(()=>vi.unstubAllEnvs());
 it('does not publish the prototype in production',()=>{
   vi.stubEnv('NODE_ENV','production');expect(()=>Preview()).toThrow('NOT_FOUND');
