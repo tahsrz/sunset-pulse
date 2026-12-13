@@ -2,6 +2,8 @@
 
 Verified December 12, 2026. The local source packet is ready for review. Production cutover and the Vercel downgrade are not ready.
 
+**Integration update:** The verified repair `b5f7df1c` from PR #122 is now included in this draft branch through source merge `a763bd83`. Its six hosted checks passed before integration. This resolves the dependency/heap baseline described below in source; the combined migration needs its own exact-commit CI result. See [combined review and fresh cutover evidence](migration-integration-and-cutover-2026-12-12.md). Main and production are unchanged. Anonymous retrieval of both existing Drive disclosure PDFs now passes.
+
 ## Audit follow-up
 
 Follow-up changes were already present in the migration worktree when this continuation started. They have now been checked independently against the December 11 audit:
@@ -30,7 +32,7 @@ Verification ran from a source snapshot under `C:/Users/Taz/SunsetPulse/output/m
 
 Full mixed-app suite, production acceptance and hosted CI are not claimed as passing. The new Node 24 CI workflow provides a fresh standalone install, guard tests, typecheck, production build/export verification and production dependency audit. It contains no deployment step or Vercel credentials. Hosted execution must be checked on the review commit.
 
-The legacy root lockfile has a separate failing production audit: **nine vulnerable packages (one moderate, five high, three critical)**. Packages are `@prisma/config`, `cross-spawn`, `dompurify`, `effect`, `mongodb`, `mongoose`, `next`, `prisma` and `ws`. This is the existing mixed-app dependency tree, not the standalone personal package. Some suggested fixes change major versions; no forced upgrade or audit exemption was applied. The existing root CI audit remains a blocker until a separately tested dependency change resolves it. Evidence is `root-audit-before.json` in the local verification directory.
+The original legacy root lockfile audit had **nine vulnerable packages (one moderate, five high, three critical)**; its hosted fresh install reported 12 propagated findings. These are historical baselines. The separately tested repair now included in this branch has zero findings and passed its hosted checks without lowering the threshold or downgrading Prisma. The combined commit's check remains required. Original evidence is `root-audit-before.json`; repair evidence is in `output/legacy-ci-repair-2026-12-12/` in the original workspace.
 
 ## Changes in this continuation
 
@@ -48,11 +50,11 @@ The legacy root lockfile has a separate failing production audit: **nine vulnera
 
 | Gate | Next evidence or action |
 | --- | --- |
-| Exact review commit and CI | Review the source packet, create the intended commit/draft PR, then verify checks against that commit. Resolve dependency findings without lowering the audit threshold. |
+| Exact review commit and CI | PR #121 now integrates the verified repair from PR #122. Verify all seven jobs on the exact combined commit before review; neither PR is merged into main. |
 | Business and disclosure destinations | Existing public Drive replacements for IABS and consumer notice are verified and recorded in the link-cutover document. Apply them to signatures/business surfaces, then reconcile old URLs, listing, booking and other business links before cutover. A local seller pause does not resolve the rest of the site. |
 | Existing project bindings | Inspect the configured build root, environment variable names/targets/shared groups, deployed schedules, wildcard/tenant aliases and old previews. Never copy secret values into this packet. |
 | Data, jobs and provider obligations | Reconcile retained records, storage, callbacks, pending work and any financial obligations before disabling their current services. Owner-reported absence of customers is recorded separately from account evidence. |
 | Lofty | Waiting for Taz's working account access. Then verify the personal Real-associated account's actual entitlement, native capture/follow-up and authorized L3 team lead routing before contact migration or custom integration. |
 | Owner-controlled Vercel change | Taz already chose `sunsetpulse.app` and `www.sunsetpulse.app`; keep the wildcard excluded. He will handle the downgrade after reviewed deployment/domain/data/job cutover evidence is complete. |
 
-The next technical step is reviewing/committing the packet and running the new CI checks. The next operational step is resolving the business-link destinations and existing project bindings. Neither requires rebuilding the personal app or recreating a CRM.
+The next technical step is checking the integrated migration commit and reviewing the drafts. Operational work remains business-link application, provider/job/data reconciliation, and missing project metadata. Lofty access is still required before its account-dependent pilot.
