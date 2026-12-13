@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "status": "personal-only-hobby-target-confirmed; cutover-not-started; production-unchanged",
+  "commercialService": {
+    "name": "Commercial Pulse",
+    "currentMonolith": "apps/pulse",
+    "targetSourceRoot": "apps/commercial-pulse",
+    "deployment": "closed local archive only; not part of the Vercel Hobby downgrade target",
+    "hostname": "none planned",
+    "routeInventory": "docs/commercial-service-routes-2026-12-10.json",
+    "routeOwnershipCandidates": {
+      "total": 450,
+      "commercial": 260,
+      "personal": 14,
+      "sharedOrUnknown": 176,
+      "classificationMethod": "path-prefix candidate rules; import/data/provider review still required"
+    },
+    "cronSource": "apps/pulse/vercel.json",
+    "baseCronCount": 9,
+    "sourceCronCount": 10,
+    "mixedCronWork": [
+      "/api/atlas/processes/health: Wikipedia heartbeat monitor and operational alert",
+      "/api/admin/scan-upload-maintenance/cron: scan-upload reconciliation and shared-storage health"
+    ],
+    "dataAndCredentials": "commercial-service-only; inventory and move individually; no personal-project inheritance",
+    "offSwitch": {
+      "primary": "pause only the isolated Commercial Pulse project/service",
+      "applicationGuard": "Implemented in the local archived shell; not deployed and not part of the Hobby target",
+      "implementation": [],
+      "closedState": "maintenance",
+      "isolatedProjectDefault": "closed unless explicit enable after extraction",
+      "guardWorkersAndCallbacks": true,
+      "precondition": "reconcile/drain queues and transfer required provider callbacks before closing those paths"
+    }
+  },
+  "personalService": {
+    "name": "Personal Pulse",
+    "sourceRoot": "apps/personal-pulse",
+    "deployment": "standalone static-only personal build accepted locally for / and /play/chess; Vercel project setup and production cutover pending",
+    "hostname": "sunsetpulse.app and www.sunsetpulse.app retained for the personal site; current observed apex redirects to www",
+    "wildcardHostname": "*.sunsetpulse.app excluded from the personal project and must be separately migrated or retired",
+    "personalUseOnly": true,
+    "noMlsOrIdx": true,
+    "noPrivateBusinessData": true,
+    "noRealEstateBusinessWorkflows": true,
+    "commercialRoutes": false,
+    "apiRoutes": false,
+    "cronJobs": false,
+    "sharedDomainRouter": false,
+    "proxyToCommercialService": false,
+    "routeAllowlist": "docs/personal-deployment-allowlist-2026-12-10.json"
+  },
+  "routing": {
+    "sharedMicrofrontendsGroup": false,
+    "personalProjectRoutesCommercialTraffic": false,
+    "commercialProjectOwnsBusinessHostnames": "separate business system; no Sunset Pulse hobby deployment",
+    "legacyCommercialLinks": "keep the existing mixed production site unchanged until links are moved or retired in a reviewed cutover"
+  },
+  "ownerDecision": {
+    "personalUsePurpose": "Taz confirmed on 2026-12-11 that the Vercel Hobby app is genuinely personal and unrelated to real-estate work; Realtor work moves to a different system",
+    "personalHostnames": "Keep sunsetpulse.app and www.sunsetpulse.app for the personal site; preserve observed apex-to-www redirect at approved cutover",
+    "wildcardHostnames": "Keep *.sunsetpulse.app off the personal project; tenant/business aliases must be separately migrated or retired",
+    "excludeMlsAndPrivateBusinessAccess": true,
+    "temporarySellerFunnelDeactivation": "approved in chat; not applied",
+    "sharedProjectPause": "rejected by automatic approval review because it would disable unrelated site routes, wildcard hostnames and APIs",
+    "dataDeletion": false,
+    "paidProvisioning": false,
+    "productionDeploymentOrRouting": false
+  },
+  "requiredGatesBeforeDowngrade": [
+    "standalone personal project passes browser acceptance and contains no Realtor, MLS/IDX, listing, lead, client, disclosure, business API, private-data, credential, webhook, or cron capability",
+    "approved personal route allowlist is explicit; unapproved routes remain blocked from deployment",
+    "all business domains and legal links are moved to the external business system or explicitly retired before old-project retirement",
+    "all deployed cron jobs, pending work, callbacks, payments, storage, and retention duties are reconciled against source",
+    "old mixed Vercel deployment is replaced or retired; no business routes or APIs remain on Hobby",
+    "Vercel plan, invoice, renewal date, add-ons and effective downgrade terms are verified"
+  ]
+}

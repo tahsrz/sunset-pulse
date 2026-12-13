@@ -1,0 +1,3615 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T00:55:34.281Z",
+  "sourceRoot": "apps/pulse/app",
+  "policy": "Candidate ownership only. Every shared-or-unknown route requires human review; route prefixes do not prove runtime dependency isolation.",
+  "summary": {
+    "page:shared-or-unknown": 61,
+    "page:personal-candidate": 14,
+    "page:commercial-candidate": 75,
+    "api-or-handler:commercial-candidate": 185,
+    "api-or-handler:shared-or-unknown": 115
+  },
+  "routes": [
+    {
+      "route": "/(.)tah/[slug]",
+      "kind": "page",
+      "sourceFile": "app/@modal/(.)tah/[slug]/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/abidan",
+      "kind": "page",
+      "sourceFile": "app/abidan/page.jsx",
+      "owner": "personal-candidate",
+      "confidence": "route-family",
+      "reason": "Possible personal experience; review purpose, license, storage, and provider calls."
+    },
+    {
+      "route": "/abidan/war-room",
+      "kind": "page",
+      "sourceFile": "app/abidan/war-room/page.tsx",
+      "owner": "personal-candidate",
+      "confidence": "route-family",
+      "reason": "Possible personal experience; review purpose, license, storage, and provider calls."
+    },
+    {
+      "route": "/admin/agent-leads",
+      "kind": "page",
+      "sourceFile": "app/admin/agent-leads/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/branding",
+      "kind": "page",
+      "sourceFile": "app/admin/branding/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/cms",
+      "kind": "page",
+      "sourceFile": "app/admin/cms/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/cms/setup",
+      "kind": "page",
+      "sourceFile": "app/admin/cms/setup/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/hot-list",
+      "kind": "page",
+      "sourceFile": "app/admin/hot-list/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/intelligence",
+      "kind": "page",
+      "sourceFile": "app/admin/intelligence/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/launch-kit",
+      "kind": "page",
+      "sourceFile": "app/admin/launch-kit/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/lead-drafts",
+      "kind": "page",
+      "sourceFile": "app/admin/lead-drafts/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/lead-engine",
+      "kind": "page",
+      "sourceFile": "app/admin/lead-engine/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/listings",
+      "kind": "page",
+      "sourceFile": "app/admin/listings/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/marketing",
+      "kind": "page",
+      "sourceFile": "app/admin/marketing/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/marketing/readiness",
+      "kind": "page",
+      "sourceFile": "app/admin/marketing/readiness/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/orchestrator",
+      "kind": "page",
+      "sourceFile": "app/admin/orchestrator/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/profit",
+      "kind": "page",
+      "sourceFile": "app/admin/profit/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/prompts",
+      "kind": "page",
+      "sourceFile": "app/admin/prompts/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/property-scans/[scanId]/preview",
+      "kind": "page",
+      "sourceFile": "app/admin/property-scans/[scanId]/preview/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/property-scans",
+      "kind": "page",
+      "sourceFile": "app/admin/property-scans/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/pulse",
+      "kind": "page",
+      "sourceFile": "app/admin/pulse/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/research-desk",
+      "kind": "page",
+      "sourceFile": "app/admin/research-desk/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/scheduling",
+      "kind": "page",
+      "sourceFile": "app/admin/scheduling/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/site-reviews",
+      "kind": "page",
+      "sourceFile": "app/admin/site-reviews/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/admin/sprints",
+      "kind": "page",
+      "sourceFile": "app/admin/sprints/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/agent",
+      "kind": "page",
+      "sourceFile": "app/agent/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/api/admin/acquire",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/acquire/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/agent-leads/[leadId]/cma-details",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/agent-leads/[leadId]/cma-details/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/agent-leads/[leadId]/cma-reviews",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/agent-leads/[leadId]/cma-reviews/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/agent-leads/action-events",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/agent-leads/action-events/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/agent-leads/alerts",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/agent-leads/alerts/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/agent-leads/cma-retention/cron",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/agent-leads/cma-retention/cron/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/agent-leads/notifications",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/agent-leads/notifications/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/agent-leads",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/agent-leads/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/archive",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/archive/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/audit/pulsehash",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/audit/pulsehash/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/automations/hotlist-email/cron",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/automations/hotlist-email/cron/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/automations/hotlist-email",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/automations/hotlist-email/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/automations/hotlist-email/worker",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/automations/hotlist-email/worker/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/admin/branding",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/branding/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/harvest",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/harvest/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/intelligence",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/intelligence/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/leads/[id]/enrich",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/leads/[id]/enrich/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/leads/correspondence",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/leads/correspondence/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/leads/discover/tad",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/leads/discover/tad/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/leads",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/leads/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/library",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/library/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/listings",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/listings/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/marketing/readiness",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/marketing/readiness/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/marketing",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/marketing/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/mls/status",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/mls/status/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/mls/sync",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/mls/sync/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/orchestrator/browser-check",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/orchestrator/browser-check/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/orchestrator/command",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/orchestrator/command/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/orchestrator/status",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/orchestrator/status/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/orchestrator/terminal-intents/[id]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/orchestrator/terminal-intents/[id]/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/profit/baseline/cron",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/profit/baseline/cron/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/profit/baseline",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/profit/baseline/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/profit/checkpoints/cron",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/profit/checkpoints/cron/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/profit/invoice",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/profit/invoice/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/profit/outcomes/credit",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/profit/outcomes/credit/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/profit/scorecard",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/profit/scorecard/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/prompts",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/prompts/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/properties/hot-list/preview",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/properties/hot-list/preview/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/properties/hot-list",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/properties/hot-list/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/property-scans/[scanId]/assets/[assetId]/preview",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/property-scans/[scanId]/assets/[assetId]/preview/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/property-scans/[scanId]/reconstruct",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/property-scans/[scanId]/reconstruct/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/property-scans/[scanId]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/property-scans/[scanId]/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/property-scans",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/property-scans/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/admin/render/batch",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/render/batch/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/render/queue",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/render/queue/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/render",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/render/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/scan-upload-maintenance/cron",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/scan-upload-maintenance/cron/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/admin/sites/[siteId]/apply-vibe",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/sites/[siteId]/apply-vibe/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/sites/[siteId]/vibe",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/sites/[siteId]/vibe/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/sites/billing-recheck",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/sites/billing-recheck/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/sites/launch-kit",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/sites/launch-kit/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/sites/review",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/sites/review/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/storage/health",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/storage/health/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/stripe-events",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/stripe-events/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/admin/tours",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/admin/tours/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/agent-console/events",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/agent-console/events/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/agents/voltagent/command-advisor",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/agents/voltagent/command-advisor/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/animals/day",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/animals/day/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/atlas-pulse/[slug]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/atlas-pulse/[slug]/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/atlas-pulse",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/atlas-pulse/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/atlas/processes/health",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/atlas/processes/health/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/atlas/processes/heartbeat",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/atlas/processes/heartbeat/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/atlas/processes",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/atlas/processes/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/atlas/retrieval",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/atlas/retrieval/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/auth/session",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/auth/session/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/billing/grace-expiry/cron",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/billing/grace-expiry/cron/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/billing/site-portal",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/billing/site-portal/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/bookings",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/bookings/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/bookmarks/check",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/bookmarks/check/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/bookmarks",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/bookmarks/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/buyer-requests",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/buyer-requests/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/chat",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/chat/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/checkout/grill",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/checkout/grill/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/checkout",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/checkout/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/cms/ingest",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/cms/ingest/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/cms",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/cms/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/cms/setup",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/cms/setup/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/cms/transactions",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/cms/transactions/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/cms/usb",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/cms/usb/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/collections",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/collections/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/command-center/listing-intakes/[intakeId]/property-link",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/command-center/listing-intakes/[intakeId]/property-link/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/command-center/listing-intakes/[intakeId]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/command-center/listing-intakes/[intakeId]/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/command-center/listing-intakes",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/command-center/listing-intakes/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/commands/actions",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/commands/actions/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/commands/attention",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/commands/attention/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/commands",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/commands/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/commands/supervisor",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/commands/supervisor/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/communications/email/send",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/communications/email/send/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/contact",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/contact/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/contracts/templates/[formId]/preview",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/contracts/templates/[formId]/preview/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/contracts/templates/inspect",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/contracts/templates/inspect/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/coupons/validate",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/coupons/validate/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/demo/trigger",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/demo/trigger/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/entities/active-envoy",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/entities/active-envoy/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/entities/list",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/entities/list/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/feedback",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/feedback/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/grill/relay/call-status/[relayId]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/grill/relay/call-status/[relayId]/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/grill/relay/input/[relayId]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/grill/relay/input/[relayId]/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/grill/relay/status/[relayId]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/grill/relay/status/[relayId]/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/grill/relay/test-call",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/grill/relay/test-call/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/grill/relay/twiml/[relayId]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/grill/relay/twiml/[relayId]/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/identity/sync",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/identity/sync/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/identity/verify",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/identity/verify/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/idx/hot-moving",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/idx/hot-moving/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/intelligence/crawl-lead",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/intelligence/crawl-lead/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/intelligence/ground-truth",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/intelligence/ground-truth/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/intelligence/pulse",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/intelligence/pulse/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/intelligence/visitor-events",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/intelligence/visitor-events/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/intelligence/yield",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/intelligence/yield/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/internal/cms/test-site/reconcile",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/internal/cms/test-site/reconcile/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/internal/cms/test-site",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/internal/cms/test-site/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/inventory/restock-advice",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/inventory/restock-advice/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/jamie/audit",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/jamie/audit/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/jamie/briefing",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/jamie/briefing/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/jamie/chat",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/jamie/chat/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/jamie/dreams",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/jamie/dreams/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/jamie/guide/events",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/jamie/guide/events/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/jamie/guide",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/jamie/guide/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/jamie/joke",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/jamie/joke/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/jamie/observations/log",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/jamie/observations/log/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/jamie/purify",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/jamie/purify/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/jamie/recap",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/jamie/recap/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/jamie/reraster",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/jamie/reraster/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/jamie/shield",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/jamie/shield/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/jamie/training/gauntlet",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/jamie/training/gauntlet/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/jamie/update-site",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/jamie/update-site/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/jamie/vercel-chat",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/jamie/vercel-chat/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/jamie/vibes",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/jamie/vibes/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/kepler/listings",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/kepler/listings/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/lead-magnets",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/lead-magnets/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/leads/reengage",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/leads/reengage/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/leads",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/leads/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/location-guess/listings",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/location-guess/listings/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/market-anomaly",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/market-anomaly/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/menu",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/menu/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/messages/[id]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/messages/[id]/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/messages",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/messages/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/messages/unread-count",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/messages/unread-count/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/news",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/news/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/news/signals",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/news/signals/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/notifications/high-intent/cron",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/notifications/high-intent/cron/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/onboarding/my-site",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/onboarding/my-site/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/onboarding/site",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/onboarding/site/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/orders/[id]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/orders/[id]/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/orders",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/orders/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/properties/[id]/recon",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/properties/[id]/recon/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/properties/[id]/rent",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/properties/[id]/rent/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/properties/[id]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/properties/[id]/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/properties/discover",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/properties/discover/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/properties/featured",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/properties/featured/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/properties/hot-list",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/properties/hot-list/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/properties",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/properties/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/properties/search/advanced",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/properties/search/advanced/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/properties/search",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/properties/search/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/properties/user/[userId]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/properties/user/[userId]/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/property-scans/[scanId]/assets",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/property-scans/[scanId]/assets/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/property-scans/[scanId]/reviewers",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/property-scans/[scanId]/reviewers/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/property-scans/[scanId]/uploads/[uploadId]/complete",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/property-scans/[scanId]/uploads/[uploadId]/complete/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/property-scans/[scanId]/uploads/[uploadId]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/property-scans/[scanId]/uploads/[uploadId]/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/property-scans/[scanId]/uploads",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/property-scans/[scanId]/uploads/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/property-scans",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/property-scans/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/property-shortlist/plan",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/property-shortlist/plan/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/property-shortlist",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/property-shortlist/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/realtor/business-summary",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/business-summary/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/buyer-requests",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/buyer-requests/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/consultations/cancel",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/consultations/cancel/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/consultations",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/consultations/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/financial-records/export",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/financial-records/export/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/financial-records",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/financial-records/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/goals",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/goals/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/jamie/proposals",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/jamie/proposals/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/leads/outcomes",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/leads/outcomes/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/leads",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/leads/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/leads/schedule",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/leads/schedule/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/planner/[occurrenceId]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/planner/[occurrenceId]/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/planner/campaign-tasks",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/planner/campaign-tasks/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/planner/properties",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/planner/properties/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/planner/property-tasks",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/planner/property-tasks/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/planner",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/planner/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/preferences",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/preferences/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/property-profile",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/property-profile/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/reminders",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/reminders/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/seller-service/overview",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/seller-service/overview/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/seller-service/priorities",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/seller-service/priorities/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/seller-service",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/seller-service/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/realtor/today",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/realtor/today/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/scheduler",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/scheduler/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/scheduling/approve",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/scheduling/approve/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/scheduling/bulk",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/scheduling/bulk/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/scheduling/conflicts",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/scheduling/conflicts/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/scheduling/dispatch",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/scheduling/dispatch/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/scheduling/escalation/cron",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/scheduling/escalation/cron/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/scheduling/predict",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/scheduling/predict/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/scheduling/public",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/scheduling/public/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/scheduling/rates",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/scheduling/rates/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/scheduling",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/scheduling/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/scheduling/sms/incoming",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/scheduling/sms/incoming/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/scheduling/staff",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/scheduling/staff/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/search/alerts",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/search/alerts/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/seller-consultations/availability",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/seller-consultations/availability/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/seller-consultations/reservations",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/seller-consultations/reservations/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/seller-offer-events",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/seller-offer-events/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/seller-plan/preview/property-lookup",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/seller-plan/preview/property-lookup/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/seller-portal",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/seller-portal/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/seller-video-briefs/attributions",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/seller-video-briefs/attributions/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/seller-video-briefs/outcomes",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/seller-video-briefs/outcomes/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/seller-video-briefs/publications",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/seller-video-briefs/publications/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/seller-video-briefs/review",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/seller-video-briefs/review/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/seller-video-briefs",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/seller-video-briefs/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/signing/[token]/final-pdf",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/signing/[token]/final-pdf/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/signing/[token]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/signing/[token]/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/signing/packets",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/signing/packets/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/signing/representation",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/signing/representation/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/sites/leads",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/sites/leads/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/sms/opt-in",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/sms/opt-in/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/sprints",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/sprints/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/sqlsync/command-journal",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/sqlsync/command-journal/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/storytime/[id]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/storytime/[id]/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/storytime",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/storytime/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/studio",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/studio/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/sunset-chat/[id]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/sunset-chat/[id]/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/sunset-chat/moderation",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/sunset-chat/moderation/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/sunset-chat",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/sunset-chat/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/tah/[slug]/download",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tah/[slug]/download/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/tah/[slug]/meta",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tah/[slug]/meta/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/tah/atlas/globe",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tah/atlas/globe/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/tah/atlas/manifest",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tah/atlas/manifest/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/tah/atlas/map",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tah/atlas/map/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/tah/atlas/probe",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tah/atlas/probe/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/tah/eval",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tah/eval/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/tah/fact",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tah/fact/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/tah/forge",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tah/forge/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/tah/master/places",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tah/master/places/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/tah/master",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tah/master/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/tah/master/search",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tah/master/search/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/tah/master/sources",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tah/master/sources/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/tah",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tah/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/telegram/webhook",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/telegram/webhook/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/tenancy/domain-projection/cron",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tenancy/domain-projection/cron/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/tensorzero/command-evals",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tensorzero/command-evals/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/tensorzero/feedback",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tensorzero/feedback/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/tensorzero/jamie-chat",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tensorzero/jamie-chat/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/texas-history/[slug]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/texas-history/[slug]/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/texas-history",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/texas-history/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/api/tours",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/tours/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/user/interests",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/user/interests/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/user/settings",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/user/settings/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/valuation",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/valuation/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/value-guess/listings",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/value-guess/listings/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/verifone/mock/event",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/verifone/mock/event/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/verifone/queue",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/verifone/queue/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/verifone/transaction/prepare",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/verifone/transaction/prepare/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/verifone/webhook",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/verifone/webhook/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/vibes/[vibeId]/archive",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/vibes/[vibeId]/archive/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/vibes/[vibeId]/audit",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/vibes/[vibeId]/audit/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/vibes/[vibeId]/compare",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/vibes/[vibeId]/compare/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/vibes/[vibeId]/preview",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/vibes/[vibeId]/preview/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/vibes/[vibeId]/publish",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/vibes/[vibeId]/publish/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/vibes/[vibeId]/reject",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/vibes/[vibeId]/reject/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/vibes/[vibeId]/restore",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/vibes/[vibeId]/restore/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/vibes/[vibeId]/revisions/[revisionId]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/vibes/[vibeId]/revisions/[revisionId]/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/vibes/[vibeId]/revisions",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/vibes/[vibeId]/revisions/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/vibes/[vibeId]/rollback",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/vibes/[vibeId]/rollback/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/vibes/[vibeId]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/vibes/[vibeId]/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/vibes/[vibeId]/source",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/vibes/[vibeId]/source/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/vibes/[vibeId]/submit",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/vibes/[vibeId]/submit/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/vibes/[vibeId]/trash",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/vibes/[vibeId]/trash/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/vibes/bulk",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/vibes/bulk/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/vibes",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/vibes/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/vibes/taxonomy",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/vibes/taxonomy/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/voice/inbound",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/voice/inbound/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/webhook/stripe",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/webhook/stripe/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/webhooks/seller-email",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/webhooks/seller-email/route.ts",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial API family; verify imports, data stores, callbacks, and consumers."
+    },
+    {
+      "route": "/api/workspace-invitations/accept",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspace-invitations/accept/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/apps/launch",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/apps/launch/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/apps",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/apps/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/checkpoints",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/checkpoints/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/connector-health/check",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/connector-health/check/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/connectors/[connectionId]/provider-adapter",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/connectors/[connectionId]/provider-adapter/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/effect-receipts/[receiptId]/recovery-review",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/effect-receipts/[receiptId]/recovery-review/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/effect-receipts/[receiptId]/retry-intents",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/effect-receipts/[receiptId]/retry-intents/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/invitations/[invitationId]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/invitations/[invitationId]/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/invitations",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/invitations/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/layout",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/layout/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/members",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/members/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/provider-adapters/[reviewId]/revoke",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/provider-adapters/[reviewId]/revoke/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/provider-exceptions/[exceptionId]/resolve",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/provider-exceptions/[exceptionId]/resolve/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/quotas/providers",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/quotas/providers/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/quotas/reconcile",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/quotas/reconcile/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/quotas",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/quotas/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/runs/[runId]",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/runs/[runId]/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/runs/recover",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/runs/recover/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/runs",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/runs/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces/[workspaceId]/runs/supersede",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/[workspaceId]/runs/supersede/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/api/workspaces",
+      "kind": "api-or-handler",
+      "sourceFile": "app/api/workspaces/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped API defaults to manual review."
+    },
+    {
+      "route": "/atlas",
+      "kind": "page",
+      "sourceFile": "app/atlas/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/auth/auth-error",
+      "kind": "page",
+      "sourceFile": "app/auth/auth-error/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/auth/callback",
+      "kind": "api-or-handler",
+      "sourceFile": "app/auth/callback/route.js",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/auth/success",
+      "kind": "page",
+      "sourceFile": "app/auth/success/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/beach-volleyball",
+      "kind": "page",
+      "sourceFile": "app/beach-volleyball/page.tsx",
+      "owner": "personal-candidate",
+      "confidence": "route-family",
+      "reason": "Possible personal experience; review purpose, license, storage, and provider calls."
+    },
+    {
+      "route": "/briefing/deck/[slug]",
+      "kind": "page",
+      "sourceFile": "app/briefing/deck/[slug]/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/briefing/render/[id]",
+      "kind": "page",
+      "sourceFile": "app/briefing/render/[id]/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/business",
+      "kind": "page",
+      "sourceFile": "app/business/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/buyer-inbox",
+      "kind": "page",
+      "sourceFile": "app/buyer-inbox/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/buyer-plan/start",
+      "kind": "page",
+      "sourceFile": "app/buyer-plan/start/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/cart",
+      "kind": "page",
+      "sourceFile": "app/cart/page.jsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/collections",
+      "kind": "page",
+      "sourceFile": "app/collections/page.jsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/command-center",
+      "kind": "page",
+      "sourceFile": "app/command-center/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/consultations",
+      "kind": "page",
+      "sourceFile": "app/consultations/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/contact",
+      "kind": "page",
+      "sourceFile": "app/contact/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/contracts/promulgated/[formId]",
+      "kind": "page",
+      "sourceFile": "app/contracts/promulgated/[formId]/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/contracts/promulgated",
+      "kind": "page",
+      "sourceFile": "app/contracts/promulgated/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/contracts/promulgated/setup",
+      "kind": "page",
+      "sourceFile": "app/contracts/promulgated/setup/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/contracts/promulgated/templates",
+      "kind": "page",
+      "sourceFile": "app/contracts/promulgated/templates/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/contracts/representation",
+      "kind": "page",
+      "sourceFile": "app/contracts/representation/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/counter",
+      "kind": "page",
+      "sourceFile": "app/counter/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/dashboard",
+      "kind": "page",
+      "sourceFile": "app/dashboard/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/demo",
+      "kind": "page",
+      "sourceFile": "app/demo/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/explorer",
+      "kind": "page",
+      "sourceFile": "app/explorer/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/goals",
+      "kind": "page",
+      "sourceFile": "app/goals/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/grill/kds",
+      "kind": "page",
+      "sourceFile": "app/grill/kds/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/grill",
+      "kind": "page",
+      "sourceFile": "app/grill/page.jsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/grill/tracker/[orderId]",
+      "kind": "page",
+      "sourceFile": "app/grill/tracker/[orderId]/page.jsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/how-it-works",
+      "kind": "page",
+      "sourceFile": "app/how-it-works/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/iabs",
+      "kind": "page",
+      "sourceFile": "app/iabs/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/identity-test",
+      "kind": "page",
+      "sourceFile": "app/identity-test/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/idx",
+      "kind": "page",
+      "sourceFile": "app/idx/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/insights",
+      "kind": "page",
+      "sourceFile": "app/insights/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/investors",
+      "kind": "page",
+      "sourceFile": "app/investors/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/jamie-chat",
+      "kind": "page",
+      "sourceFile": "app/jamie-chat/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/jamie-console",
+      "kind": "page",
+      "sourceFile": "app/jamie-console/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/jamie-vibes",
+      "kind": "page",
+      "sourceFile": "app/jamie-vibes/@agents/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/jamie-vibes",
+      "kind": "page",
+      "sourceFile": "app/jamie-vibes/@feed/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/jamie-vibes",
+      "kind": "page",
+      "sourceFile": "app/jamie-vibes/@vibes/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/jamie-vibes",
+      "kind": "page",
+      "sourceFile": "app/jamie-vibes/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/keller-westlake/market-report",
+      "kind": "page",
+      "sourceFile": "app/keller-westlake/market-report/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/lead-gen/[id]",
+      "kind": "page",
+      "sourceFile": "app/lead-gen/[id]/page.jsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/lead-gen",
+      "kind": "page",
+      "sourceFile": "app/lead-gen/page.jsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/listings/[id]",
+      "kind": "page",
+      "sourceFile": "app/listings/[id]/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/listings",
+      "kind": "page",
+      "sourceFile": "app/listings/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/llms.txt",
+      "kind": "api-or-handler",
+      "sourceFile": "app/llms.txt/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/location-guess",
+      "kind": "page",
+      "sourceFile": "app/location-guess/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/login",
+      "kind": "page",
+      "sourceFile": "app/login/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/messages",
+      "kind": "page",
+      "sourceFile": "app/messages/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/neighborhoods/[slug]",
+      "kind": "page",
+      "sourceFile": "app/neighborhoods/[slug]/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/neighborhoods",
+      "kind": "page",
+      "sourceFile": "app/neighborhoods/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/news/tah",
+      "kind": "page",
+      "sourceFile": "app/news/tah/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/onboarding/site",
+      "kind": "page",
+      "sourceFile": "app/onboarding/site/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/onboarding/site/setup",
+      "kind": "page",
+      "sourceFile": "app/onboarding/site/setup/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/",
+      "kind": "page",
+      "sourceFile": "app/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/pitch",
+      "kind": "page",
+      "sourceFile": "app/pitch/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/planner",
+      "kind": "page",
+      "sourceFile": "app/planner/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/play-jamie/chess",
+      "kind": "page",
+      "sourceFile": "app/play-jamie/chess/page.tsx",
+      "owner": "personal-candidate",
+      "confidence": "route-family",
+      "reason": "Possible personal experience; review purpose, license, storage, and provider calls."
+    },
+    {
+      "route": "/play-jamie/crash-bash",
+      "kind": "page",
+      "sourceFile": "app/play-jamie/crash-bash/page.tsx",
+      "owner": "personal-candidate",
+      "confidence": "route-family",
+      "reason": "Possible personal experience; review purpose, license, storage, and provider calls."
+    },
+    {
+      "route": "/play-jamie",
+      "kind": "page",
+      "sourceFile": "app/play-jamie/page.tsx",
+      "owner": "personal-candidate",
+      "confidence": "route-family",
+      "reason": "Possible personal experience; review purpose, license, storage, and provider calls."
+    },
+    {
+      "route": "/play-jamie/poker",
+      "kind": "page",
+      "sourceFile": "app/play-jamie/poker/page.tsx",
+      "owner": "personal-candidate",
+      "confidence": "route-family",
+      "reason": "Possible personal experience; review purpose, license, storage, and provider calls."
+    },
+    {
+      "route": "/play-jamie/tetris",
+      "kind": "page",
+      "sourceFile": "app/play-jamie/tetris/page.tsx",
+      "owner": "personal-candidate",
+      "confidence": "route-family",
+      "reason": "Possible personal experience; review purpose, license, storage, and provider calls."
+    },
+    {
+      "route": "/play-jamie/volley",
+      "kind": "page",
+      "sourceFile": "app/play-jamie/volley/page.tsx",
+      "owner": "personal-candidate",
+      "confidence": "route-family",
+      "reason": "Possible personal experience; review purpose, license, storage, and provider calls."
+    },
+    {
+      "route": "/premium",
+      "kind": "page",
+      "sourceFile": "app/premium/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/profile",
+      "kind": "page",
+      "sourceFile": "app/profile/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/properties/[id]/edit",
+      "kind": "page",
+      "sourceFile": "app/properties/[id]/edit/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/properties/[id]",
+      "kind": "page",
+      "sourceFile": "app/properties/[id]/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/properties/add",
+      "kind": "page",
+      "sourceFile": "app/properties/add/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/properties",
+      "kind": "page",
+      "sourceFile": "app/properties/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/properties/saved",
+      "kind": "page",
+      "sourceFile": "app/properties/saved/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/properties/search-results",
+      "kind": "page",
+      "sourceFile": "app/properties/search-results/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/property-profile/[token]",
+      "kind": "page",
+      "sourceFile": "app/property-profile/[token]/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/property-shortlist",
+      "kind": "page",
+      "sourceFile": "app/property-shortlist/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/pulse-quest",
+      "kind": "page",
+      "sourceFile": "app/pulse-quest/page.tsx",
+      "owner": "personal-candidate",
+      "confidence": "route-family",
+      "reason": "Possible personal experience; review purpose, license, storage, and provider calls."
+    },
+    {
+      "route": "/register",
+      "kind": "page",
+      "sourceFile": "app/register/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/reraster",
+      "kind": "page",
+      "sourceFile": "app/reraster/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/retail-clash",
+      "kind": "page",
+      "sourceFile": "app/retail-clash/page.tsx",
+      "owner": "personal-candidate",
+      "confidence": "route-family",
+      "reason": "Possible personal experience; review purpose, license, storage, and provider calls."
+    },
+    {
+      "route": "/scan-studio",
+      "kind": "page",
+      "sourceFile": "app/scan-studio/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/schedule",
+      "kind": "page",
+      "sourceFile": "app/schedule/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/scythe",
+      "kind": "page",
+      "sourceFile": "app/scythe/page.tsx",
+      "owner": "personal-candidate",
+      "confidence": "route-family",
+      "reason": "Possible personal experience; review purpose, license, storage, and provider calls."
+    },
+    {
+      "route": "/seller-business",
+      "kind": "page",
+      "sourceFile": "app/seller-business/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/seller-cases/[leadId]",
+      "kind": "page",
+      "sourceFile": "app/seller-cases/[leadId]/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/seller-cases/[leadId]/property-profile",
+      "kind": "page",
+      "sourceFile": "app/seller-cases/[leadId]/property-profile/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/seller-cases",
+      "kind": "page",
+      "sourceFile": "app/seller-cases/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/seller-inbox",
+      "kind": "page",
+      "sourceFile": "app/seller-inbox/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/seller-plan",
+      "kind": "page",
+      "sourceFile": "app/seller-plan/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/seller-plan/preview",
+      "kind": "page",
+      "sourceFile": "app/seller-plan/preview/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/seller-plan/start",
+      "kind": "page",
+      "sourceFile": "app/seller-plan/start/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/seller-portal",
+      "kind": "page",
+      "sourceFile": "app/seller-portal/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/seller-setup",
+      "kind": "page",
+      "sourceFile": "app/seller-setup/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/sign/[token]",
+      "kind": "page",
+      "sourceFile": "app/sign/[token]/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/sites/[site]/[[...path]]",
+      "kind": "page",
+      "sourceFile": "app/sites/[site]/[[...path]]/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/sms-opt-in",
+      "kind": "page",
+      "sourceFile": "app/sms-opt-in/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/spatial-lab/deck",
+      "kind": "page",
+      "sourceFile": "app/spatial-lab/deck/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/spatial-lab",
+      "kind": "page",
+      "sourceFile": "app/spatial-lab/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/sprints",
+      "kind": "page",
+      "sourceFile": "app/sprints/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/storytime",
+      "kind": "page",
+      "sourceFile": "app/storytime/page.tsx",
+      "owner": "personal-candidate",
+      "confidence": "route-family",
+      "reason": "Possible personal experience; review purpose, license, storage, and provider calls."
+    },
+    {
+      "route": "/studio",
+      "kind": "page",
+      "sourceFile": "app/studio/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/sunset-chat",
+      "kind": "page",
+      "sourceFile": "app/sunset-chat/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/tah/[slug]/headless",
+      "kind": "api-or-handler",
+      "sourceFile": "app/tah/[slug]/headless/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/tah/[slug]",
+      "kind": "page",
+      "sourceFile": "app/tah/[slug]/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/tah/headless",
+      "kind": "api-or-handler",
+      "sourceFile": "app/tah/headless/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/tah/index.json",
+      "kind": "api-or-handler",
+      "sourceFile": "app/tah/index.json/route.ts",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/tah",
+      "kind": "page",
+      "sourceFile": "app/tah/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    },
+    {
+      "route": "/today",
+      "kind": "page",
+      "sourceFile": "app/today/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/tour-studio",
+      "kind": "page",
+      "sourceFile": "app/tour-studio/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/valuation",
+      "kind": "page",
+      "sourceFile": "app/valuation/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/value-guess",
+      "kind": "page",
+      "sourceFile": "app/value-guess/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/vibe-lab",
+      "kind": "page",
+      "sourceFile": "app/vibe-lab/page.tsx",
+      "owner": "personal-candidate",
+      "confidence": "route-family",
+      "reason": "Possible personal experience; review purpose, license, storage, and provider calls."
+    },
+    {
+      "route": "/vibes/[vibeId]/actions",
+      "kind": "page",
+      "sourceFile": "app/vibes/[vibeId]/actions/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/vibes/[vibeId]/apply",
+      "kind": "page",
+      "sourceFile": "app/vibes/[vibeId]/apply/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/vibes/[vibeId]/audit",
+      "kind": "page",
+      "sourceFile": "app/vibes/[vibeId]/audit/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/vibes/[vibeId]/compare",
+      "kind": "page",
+      "sourceFile": "app/vibes/[vibeId]/compare/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/vibes/[vibeId]/edit",
+      "kind": "page",
+      "sourceFile": "app/vibes/[vibeId]/edit/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/vibes/[vibeId]/preview",
+      "kind": "page",
+      "sourceFile": "app/vibes/[vibeId]/preview/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/vibes/[vibeId]/publish",
+      "kind": "page",
+      "sourceFile": "app/vibes/[vibeId]/publish/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/vibes/[vibeId]/revisions",
+      "kind": "page",
+      "sourceFile": "app/vibes/[vibeId]/revisions/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/vibes/[vibeId]/source",
+      "kind": "page",
+      "sourceFile": "app/vibes/[vibeId]/source/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/vibes/[vibeId]/submit",
+      "kind": "page",
+      "sourceFile": "app/vibes/[vibeId]/submit/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/vibes/new",
+      "kind": "page",
+      "sourceFile": "app/vibes/new/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/vibes",
+      "kind": "page",
+      "sourceFile": "app/vibes/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/vibes/taxonomy",
+      "kind": "page",
+      "sourceFile": "app/vibes/taxonomy/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/workspace-invitations/accept",
+      "kind": "page",
+      "sourceFile": "app/workspace-invitations/accept/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Unmapped route defaults to manual review."
+    },
+    {
+      "route": "/workspaces/[workspaceId]/access",
+      "kind": "page",
+      "sourceFile": "app/workspaces/[workspaceId]/access/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/workspaces/[workspaceId]/canvas",
+      "kind": "page",
+      "sourceFile": "app/workspaces/[workspaceId]/canvas/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/workspaces/[workspaceId]/inbox",
+      "kind": "page",
+      "sourceFile": "app/workspaces/[workspaceId]/inbox/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/workspaces/[workspaceId]/runs/[runId]",
+      "kind": "page",
+      "sourceFile": "app/workspaces/[workspaceId]/runs/[runId]/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/workspaces",
+      "kind": "page",
+      "sourceFile": "app/workspaces/page.tsx",
+      "owner": "commercial-candidate",
+      "confidence": "route-family",
+      "reason": "Matched commercial page family; verify shared layouts and data dependencies."
+    },
+    {
+      "route": "/worldoftah",
+      "kind": "page",
+      "sourceFile": "app/worldoftah/page.tsx",
+      "owner": "shared-or-unknown",
+      "confidence": "manual-review",
+      "reason": "Shared, research, or mixed dependency identified in migration review."
+    }
+  ]
+}

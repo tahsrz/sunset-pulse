@@ -2,6 +2,9 @@
   "name": "property-pulse",
   "version": "0.2.0",
   "private": true,
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "scripts": {
     "dev": "next dev",
     "preview:home-journey": "node scripts/guided-journey-preview.mjs",
@@ -29,6 +32,7 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
+    "inventory:deployment-routes": "node scripts/generate-deployment-route-inventory.mjs",
     "seller-business:preflight": "node scripts/seller-release-preflight.mjs",
     "seller-business:runtime-preflight": "node scripts/seller-runtime-preflight.mjs",
     "test:seller-business:preflight": "node --test scripts/seller-release-preflight.test.mjs",
@@ -126,10 +130,10 @@
     "groq-sdk": "^1.1.2",
     "lucide-react": "^1.7.0",
     "mapbox-gl": "^3.1.2",
-    "mongodb": "^6.3.0",
-    "mongoose": "^8.24.8",
+    "mongodb": "7.9.1",
+    "mongoose": "9.13.4",
     "mysql2": "3.24.4",
-    "next": "^15.5.28",
+    "next": "^15.5.29",
     "pdf-lib": "^1.17.1",
     "photoswipe": "^5.4.3",
     "prop-types": "^15.8.1",

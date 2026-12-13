@@ -5,9 +5,11 @@ import { applyPublicApiRateLimit } from '@/lib/core/publicApiRateLimit';
 import { getTenantSite } from '@/lib/sites/siteData';
 import { normalizeCampaign } from '@/lib/marketing/leadMagnetContract';
 import { supabaseAdmin } from '@/lib/supabase';
+import { isPublicSellerIntakeEnabled } from '@/lib/marketing/publicSellerIntake.server';
 const schema = z.object({ consent: z.literal(true), visitId: z.string().guid(), type: z.enum(['visit','offer_click']), campaign: z.string().max(80).nullable() }).strict();
 export const dynamic = 'force-dynamic';
 export async function POST(request: NextRequest) {
+  if (!isPublicSellerIntakeEnabled()) return NextResponse.json({ ok: false }, { status: 503, headers: { 'Cache-Control': 'no-store' } });
   const site = process.env.KELLER_WESTLAKE_AGENT_SITE?.trim().toLowerCase();
   if (!site || !/^[a-z0-9-]{1,63}$/.test(site)) return NextResponse.json({ ok: false }, { status: 503 });
   try {

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "service": "commercial-pulse",
+  "status": "migration-shell-closed",
+  "extractedRoutes": [
+    {
+      "path": "/iabs",
+      "source": "apps/pulse/app/iabs/page.tsx",
+      "dependencies": [
+        "components/IABSDisclosure.tsx",
+        "config/brokerage-disclosure.json",
+        "public/compliance/tahsin-reza-real-broker-iabs.pdf"
+      ],
+      "dataClass": "public-business-disclosure",
+      "interactiveSideEffects": false,
+      "publicEnablement": "blocked-until-host-and-legal-link-cutover-approved"
+    }
+  ],
+  "publiclyEnabledRoutes": [],
+  "cronSchedules": []
+}
