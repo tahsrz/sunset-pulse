@@ -35,7 +35,7 @@
   },
   "dependencies": {
     "dompurify": "3.5.1",
-    "mysql2": "3.24.4",
+    "mysql2": "3.27.0",
     "postcss": "8.5.26",
     "typescript": "6.0.2"
   },
@@ -141,7 +141,7 @@
     "cross-spawn": "7.1.1",
     "yaml": "2.9.0",
     "sharp": "0.35.5",
-    "mysql2": "3.24.4",
+    "mysql2": "3.27.0",
     "fflate": "0.8.3",
     "deepmerge-ts": "8.0.0",
     "@prisma/config": {
