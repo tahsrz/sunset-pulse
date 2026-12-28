@@ -1,7 +1,14 @@
+import type { Types } from 'mongoose';
+
 export interface LeadDocument {
   _id: string;
   email?: string;
   name?: string;
+  phone?: string;
+  property?: string | Types.ObjectId;
+  status?: 'new' | 'contacted' | 'closed' | 'lost';
+  marketingConsent?: boolean;
+  crossPlatformConsent?: boolean;
   probability: number;
   lastActivity?: Date | string;
   updatedAt?: Date | string;
@@ -26,6 +33,7 @@ export interface PropertyDocument {
 export interface MenuItemDocument {
   _id?: string;
   id?: string;
+  agentId?: string;
   name: string;
   price: number;
   description?: string;
@@ -38,7 +46,15 @@ export function formatMenuItemSummary(item: Pick<MenuItemDocument, 'name' | 'pri
 }
 
 export interface ViralAssetDocument {
+  name?: string;
+  type?: 'STICKER' | 'BACKGROUND' | 'VIDEO';
   path: string;
+  sourceUrl?: string;
+  metadata?: {
+    characterId?: string;
+    location?: string;
+    tags?: string[];
+  };
 }
 
 export interface EntityDocument {
