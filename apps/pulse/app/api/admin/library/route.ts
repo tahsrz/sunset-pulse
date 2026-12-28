@@ -11,7 +11,7 @@ import { z } from 'zod';
 const assetSchema = z.object({
   name: z.string().trim().min(1).max(200),
   path: z.string().trim().min(1).max(500),
-  type: z.string().trim().max(80).optional(),
+  type: z.string().trim().pipe(z.enum(['STICKER', 'BACKGROUND', 'VIDEO'])).optional(),
 }).strict();
 
 

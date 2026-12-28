@@ -5,6 +5,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import logo from '@/assets/images/logo-white.png';
+import brokerageDisclosure from '@/config/brokerage-disclosure.json';
 
 const footerLinks = [
   { href: '/atlas', label: 'Atlas' },
@@ -23,7 +24,7 @@ const complianceLinks = [
   },
   { href: '/iabs', label: 'IABS Interactive' },
   {
-    href: 'https://www.dropbox.com/scl/fi/xjnnszs2h24nq95tvdmts/Information-About-Brokerage-Services.pdf?rlkey=uwn66iikqswvjscfr86dos7tk&e=1&st=bp3w9yw4&dl=0',
+    href: brokerageDisclosure.pdfPath,
     label: 'IABS PDF',
     external: true
   }

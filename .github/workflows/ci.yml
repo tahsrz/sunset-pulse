@@ -119,6 +119,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
+      NODE_OPTIONS: '--max-old-space-size=4096'
       NEXT_PUBLIC_MOCK_MODE: 'true'
       NEXT_PUBLIC_ROOT_DOMAIN: localhost
       NEXT_PUBLIC_SUPABASE_URL: https://example.supabase.co
@@ -146,7 +147,7 @@ jobs:
         run: npx playwright install --with-deps chromium
 
       - name: Run Public Site E2E
-        run: npm run test:e2e --workspace=apps/pulse -- tests/jamie-public-guide.spec.ts tests/homepage-responsive.spec.ts tests/lead-integrity.spec.ts tests/keller-hicks-inquiry.spec.ts --reporter=line
+        run: npm run test:e2e --workspace=apps/pulse -- tests/jamie-public-guide.spec.ts tests/homepage-responsive.spec.ts tests/lead-integrity.spec.ts tests/keller-hicks-inquiry.spec.ts tests/iabs-disclosure.spec.ts --reporter=line
 
       - name: Run Listing Editor E2E
         env:

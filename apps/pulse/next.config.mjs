@@ -60,6 +60,14 @@ const nextConfig = {
   async headers() {
     return [
       { source: '/(.*)', headers: securityHeaders },
+      {
+        source: '/compliance/tahsin-reza-real-broker-iabs.pdf',
+        headers: securityHeaders.map((header) => {
+          if (header.key === 'X-Frame-Options') return { ...header, value: 'SAMEORIGIN' };
+          if (header.key === 'Content-Security-Policy') return { ...header, value: header.value.replace("frame-ancestors 'none'", "frame-ancestors 'self'") };
+          return header;
+        }),
+      },
       { source: '/property-profile/:token', headers: [
         { key: 'Referrer-Policy', value: 'no-referrer' },
         { key: 'Cache-Control', value: 'private, no-store' },
