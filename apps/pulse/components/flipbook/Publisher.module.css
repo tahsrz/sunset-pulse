@@ -1,0 +1,66 @@
+.shell {
+  min-height: 100dvh;
+  background: #f6f5f0;
+  color: #222b2a;
+  font: 500 15px/1.5 "Segoe UI", sans-serif;
+  --line:#dedfd8;
+  --accent:#c74317;
+}
+.shell > header {
+  height: 72px; padding: 0 max(5vw, 22px); background: white;
+  display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line);
+  font-size:20px; font-weight:700; letter-spacing:-.6px;
+}
+.shell > header svg,.drop svg {color:var(--accent)}
+.shell > header span {color:#cccac3; font-weight:400}
+.shell > header a {font-size:14px; font-weight:500; color:#555d58; letter-spacing:0}
+.body {max-width:1150px; padding:54px 28px; margin:auto}
+.shell h1,.shell h2,.shell h3 {font:inherit; font-weight:650; line-height:1.15; letter-spacing:-.5px; margin:0}
+.shell h1 {font-size:clamp(34px,5vw,52px); font-weight:500; letter-spacing:-2px}
+.shell p {margin:8px 0 0; font-size:14px; color:#626965}
+.body > p {font-size:17px}
+.body aside {font-size:14px; padding:10px 16px; background:#f9e9d6; color:#733410; border-radius:9px; margin-top:22px}
+.body aside[role=alert] {background:#ffebe5; color:#902711}
+.columns {display:grid; grid-template-columns: minmax(300px, .84fr) minmax(0,1.3fr); gap:42px; margin-top:32px; align-items:start}
+.panel,.library article,.empty {padding:25px; background:white; border:1px solid var(--line); border-radius:16px; box-shadow:0 2px 5px #29281105}
+.shell h2 {font-size:21px; display:flex; align-items:center; gap:10px; margin-bottom:20px}
+.shell h2 span {font-size:14px; padding:4px 8px; background:#e5e6df; border-radius:8px}
+.panel h2 {justify-content:space-between}
+.shell button {
+  display:inline-flex; align-items:center; justify-content:center; gap:7px; border:1px solid var(--line);
+  background:white; color:inherit; border-radius:9px; padding:9px 13px; font:inherit;
+  font-size:14px; font-weight:600; cursor:pointer;
+}
+.shell button:hover {background:#f8f7f3; border-color:#a9ada6}
+.shell button:disabled {opacity:.6;cursor:default}
+.shell button.primary {background:var(--accent); color:white; border-color:var(--accent)}
+.shell button.primary:hover {background:#ac3610}
+.shell .drop {display:flex; flex-direction:column; gap:5px; min-height:188px; width:100%; background:#fafaf7;
+ border:1px dashed #bcbcb2; border-radius:12px; margin-bottom:18px; font-size:15px}
+.drop span {font-weight:400; color:#656962}
+.drop svg {margin-bottom:7px}
+.shell .drop[data-drag=true] {border-color:var(--accent);background:#fff0e8}
+.library {padding-top:8px}
+.library article {margin-bottom:16px}
+.library h3 {font-size:21px; overflow-wrap:anywhere}
+.library h3 svg {display:inline; vertical-align:middle}
+.library h3 a:hover,.shell > header a:hover {text-decoration:underline}
+.buttons {display:flex; flex-wrap:wrap; gap:8px; margin-top:22px}
+.buttons svg {width:15px; height:15px}
+.buttons button:last-child {color:#944126}
+.empty,.code {display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:240px; color:#626965; text-align:center}
+.empty strong {margin-top:14px; font-size:18px; color:#252f2a}
+.empty p {margin-top:4px}
+.shell form,.panel label {display:grid; gap:14px; min-width:0}
+.panel label {gap:6px; font-weight:600; font-size:14px}
+.shell input:not([type=file]),.shell select {width:100%; padding:10px; border:1px solid #cccfc8; border-radius:8px; background:white; font-size:16px; font-weight:400; color:inherit}
+.preview {display:flex; gap:16px; align-items:center; overflow-wrap:anywhere}
+.preview img {width:72px;max-height:108px;object-fit:contain;box-shadow:0 2px 9px #0002}
+.code {border-top:1px solid var(--line); margin-top:18px; padding-top:10px; gap:12px}
+.shell .code input {font-size:13px}
+@media(max-width: 820px) {
+  .columns {grid-template-columns:minmax(0,1fr); gap:22px}
+  .body {padding:32px 16px}
+  .panel,.library article {padding:19px}
+  .shell > header {font-size:18px; height:60px}
+}

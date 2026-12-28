@@ -62,7 +62,9 @@ export async function updateSession(request, createResponse) {
       path.startsWith('/briefing') ||
       (path.startsWith('/admin') && !localAdminRoute && !path.startsWith('/admin/scheduling'))
     ) {
-      return NextResponse.redirect(new URL('/login', request.url))
+      const login = new URL('/login', request.url)
+      if (path === '/admin/flipbooks') login.searchParams.set('next', path)
+      return NextResponse.redirect(login)
     }
   }
 
