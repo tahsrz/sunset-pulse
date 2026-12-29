@@ -1,10 +1,12 @@
 import {afterEach,beforeEach,expect,it,vi} from 'vitest';
 import {POST} from '@/app/api/seller-plan/preview/property-lookup/route';
 const {saved,examples}=vi.hoisted(()=>({saved:vi.fn(),examples:vi.fn()}));
+vi.mock('server-only',()=>({}));
 vi.mock('@/lib/marketing/homeFactsLookup.server',()=>({lookupSavedHomeFacts:saved,lookupExampleHomeFacts:examples}));
 const url='http://localhost:3000/api/seller-plan/preview/property-lookup';
 const request=(body:unknown,origin?:string)=>new Request(url,{method:'POST',headers:origin?{origin}:undefined,body:JSON.stringify(body)});
-beforeEach(()=>{vi.clearAllMocks();vi.stubEnv('NODE_ENV','development');saved.mockResolvedValue({status:'not_found'});examples.mockReturnValue({status:'not_found'});});
+// Open-intake behaviour; the closed state is covered in seller-intake-pause.test.ts.
+beforeEach(()=>{vi.clearAllMocks();vi.stubEnv('PULSE_PUBLIC_SELLER_INTAKE_ENABLED','true');vi.stubEnv('NODE_ENV','development');saved.mockResolvedValue({status:'not_found'});examples.mockReturnValue({status:'not_found'});});
 afterEach(()=>vi.unstubAllEnvs());
 it('denies production before any reader or example invocation',async()=>{
   vi.stubEnv('NODE_ENV','production');expect((await POST(request({query:'100 Example Lane',examples:true}))).status).toBe(404);

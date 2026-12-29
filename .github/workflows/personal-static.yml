@@ -1,0 +1,46 @@
+name: Personal static build
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/personal-static.yml'
+      - 'apps/personal-pulse/**'
+      - 'docs/personal-deployment-allowlist-2026-12-10.json'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/personal-static.yml'
+      - 'apps/personal-pulse/**'
+      - 'docs/personal-deployment-allowlist-2026-12-10.json'
+
+permissions:
+  contents: read
+
+jobs:
+  personal-static:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: apps/personal-pulse
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Set up Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: apps/personal-pulse/package-lock.json
+      - name: Install the standalone package
+        run: npm ci
+      - name: Check isolation regressions
+        run: npm run test:guards
+      - name: Check types
+        run: npm run typecheck
+      - name: Build and verify every exported artifact
+        run: npm run build
+      - name: Audit production dependencies
+        run: npm audit --omit=dev --audit-level=low

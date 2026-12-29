@@ -1,10 +1,12 @@
 import {homeFactsLookupInputSchema} from '@/lib/marketing/homeFactsLookup';
+import { isPublicSellerIntakeEnabled } from '@/lib/marketing/publicSellerIntake.server';
 
 export const runtime='nodejs';
 export const dynamic='force-dynamic';
 const json=(body:unknown,status=200)=>Response.json(body,{status,headers:{'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
 
 export async function POST(request:Request) {
+  if(!isPublicSellerIntakeEnabled()) return json({error:'Not found.'},404);
   if(process.env.NODE_ENV!=='development') return json({error:'Not found.'},404);
   const origin=request.headers.get('origin');
   // Next dev may normalize request.url to localhost even when the browser uses

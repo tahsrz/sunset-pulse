@@ -10,14 +10,29 @@ import { getPublishedSellerExample } from '@/lib/marketing/sellerExamples.server
 import { getPublishedSellerIntroduction } from '@/lib/marketing/sellerIntroduction.server';
 import { sellerCampaignQuery, type SellerCampaignSearchParams } from '@/lib/marketing/sellerCampaignQuery';
 import { isSellerGuidedIntakeEnabled } from '@/lib/marketing/sellerGuidedIntake.server';
+import { isPublicSellerIntakeEnabled } from '@/lib/marketing/publicSellerIntake.server';
+
+// The intake switch is read per request: never prerender or cache either state.
+export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'Free Home and Land Seller Plan | Sunset Pulse',
-  description: 'Start a conversation about selling your home or land near Sunset, Texas. Ask about what to do first or request a pricing review.',
+  title: 'Home and Land Seller Plan | Sunset Pulse',
+  description: 'Seller information and request options for homes and land near Sunset, Texas.',
   alternates: { canonical: '/seller-plan' },
 };
 
 export default async function SellerPlanPage({ searchParams }: { searchParams: Promise<SellerCampaignSearchParams & { requestKind?: string }> }) {
+  if (!isPublicSellerIntakeEnabled()) {
+    return (
+      <FieldbookShell title="Seller Requests Paused" eyebrow="Sunset Pulse">
+        <section className="fieldbook-panel mx-auto max-w-3xl" aria-labelledby="seller-intake-paused-title">
+          <h2 id="seller-intake-paused-title" className="italic">Seller requests are temporarily paused</h2>
+          <p className="mt-4 leading-7 text-slate-300">This request form is unavailable for now. No seller requests are being collected here.</p>
+          <Link href="/" className="mt-6 inline-flex min-h-11 items-center rounded-full border border-white/15 px-5 font-semibold text-cyan-100 hover:bg-white/5">Return to Sunset Pulse</Link>
+        </section>
+      </FieldbookShell>
+    );
+  }
   const params = await searchParams;
   const initialRequestKind = params.requestKind === 'pricing_review' ? 'pricing_review' : 'seller_plan';
   const campaignQuery = sellerCampaignQuery(params);

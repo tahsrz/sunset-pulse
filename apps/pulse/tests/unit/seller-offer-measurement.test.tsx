@@ -1,6 +1,6 @@
 import React from 'react';
 import {fireEvent,render,screen,waitFor} from '@testing-library/react';
-import {afterEach,expect,it,vi} from 'vitest';
+import {afterEach,beforeEach,expect,it,vi} from 'vitest';
 import {NextRequest} from 'next/server';
 import {SellerOfferMeasurement} from '@/components/lead-capture/SellerOfferMeasurement';
 const mocks=vi.hoisted(()=>({rpc:vi.fn(),rate:vi.fn(),tenant:vi.fn()}));
@@ -9,6 +9,8 @@ vi.mock('@/lib/supabase',()=>({supabaseAdmin:{rpc:mocks.rpc}}));
 vi.mock('@/lib/core/publicApiRateLimit',()=>({applyPublicApiRateLimit:mocks.rate}));
 vi.mock('@/lib/sites/siteData',()=>({getTenantSite:mocks.tenant}));
 import {POST} from '@/app/api/seller-offer-events/route';
+// Open-intake behaviour; the closed state is covered in seller-intake-pause.test.ts.
+beforeEach(()=>vi.stubEnv('PULSE_PUBLIC_SELLER_INTAKE_ENABLED','true'));
 afterEach(()=>{vi.unstubAllGlobals();vi.unstubAllEnvs();vi.clearAllMocks();});
 it('records neither visits nor request actions until the visitor opts in; disabling detaches measurement',async()=>{
   const fetcher=vi.fn<typeof fetch>().mockImplementation(async()=>Response.json({ok:true}));vi.stubGlobal('fetch',fetcher);

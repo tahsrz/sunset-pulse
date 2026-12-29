@@ -7,12 +7,14 @@ import { MAX_SELLER_REQUEST_BYTES, sellerPlanLeadVersionedSchema } from '@/lib/m
 import { isSellerGuidedIntakeEnabled } from '@/lib/marketing/sellerGuidedIntake.server';
 import { saveSellerPlanLead } from '@/lib/marketing/sellerLeadIntake.server';
 import { createSellerBookingOffer } from '@/lib/scheduling/sellerConsultationAuthority.server';
+import { isPublicSellerIntakeEnabled } from '@/lib/marketing/publicSellerIntake.server';
 
 export const dynamic = 'force-dynamic';
 const MAX_BODY_BYTES = MAX_SELLER_REQUEST_BYTES;
 const ROOT_DOMAIN = (process.env.ROOT_DOMAIN || process.env.NEXT_PUBLIC_ROOT_DOMAIN || 'sunsetpulse.app').replace(/^www\./, '').toLowerCase();
 
 export async function POST(request: Request) {
+  if (!isPublicSellerIntakeEnabled()) return response({ success: false, message: 'Seller requests are temporarily unavailable.' }, 503);
   const rawHost = request.headers.get('x-forwarded-host') || request.headers.get('host');
   const site = process.env.KELLER_WESTLAKE_AGENT_SITE?.trim().toLowerCase();
   if (!site || !/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(site)) {

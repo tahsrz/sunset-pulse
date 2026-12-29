@@ -45,6 +45,10 @@
     {
       "path": "/api/admin/automations/hotlist-email/worker",
       "schedule": "*/5 * * * *"
+    },
+    {
+      "path": "/api/admin/scan-upload-maintenance/cron",
+      "schedule": "*/5 * * * *"
     }
   ]
 }

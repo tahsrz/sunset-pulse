@@ -54,7 +54,7 @@ How to read the directory:
 | `/scan-studio` | 3D Scan Studio | Sign-in required; Consent-first phone capture; uploads remain private until agent review. |
 | `/valuation` | Property pricing review | Public entry; No automated estimate is currently offered; request a human-reviewed seller pricing conversation. |
 | `/keller-westlake/market-report` | Keller / Westlake market report | Public entry; Noindex until a current, reviewed, publication-authorized report is available. |
-| `/seller-plan` | Home and land seller plan | Public entry. The request needs a configured published agent site and Supabase intake. |
+| `/seller-plan` | Home and land seller plan | Public route; displays a paused notice by default. Intake requires the server-only `PULSE_PUBLIC_SELLER_INTAKE_ENABLED=true` flag plus a configured published agent site and Supabase intake. |
 | `/seller-plan/start` | Guided seller request | Start from the seller plan when guided intake is enabled. |
 | `/seller-plan/preview` | Guided seller prototype | Development preview with example data. |
 | `/buyer-plan/start` | Guided buyer request | Start from Explorer when guided buyer intake is enabled. |

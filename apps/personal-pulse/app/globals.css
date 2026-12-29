@@ -1,0 +1,77 @@
+:root {
+  color-scheme: dark;
+  background: #07131a;
+  color: #edf4f4;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; }
+.page {
+  width: min(100% - 40px, 860px);
+  margin: 0 auto;
+  padding: clamp(80px, 16vh, 180px) 0 48px;
+}
+.eyebrow { color: #72d9c4; font-size: 12px; font-weight: 750; letter-spacing: .18em; }
+h1 {
+  max-width: 700px;
+  margin: 20px 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(42px, 8vw, 76px);
+  font-weight: 500;
+  line-height: 1.02;
+  letter-spacing: -.045em;
+}
+.intro { max-width: 650px; color: #b4c7c9; font-size: 18px; line-height: 1.7; }
+.status {
+  display: flex; gap: 16px; align-items: flex-start; margin-top: 44px;
+  padding: 22px; border: 1px solid #24424a; border-radius: 16px; background: #0c1d25;
+}
+.status-mark { width: 10px; height: 10px; flex: none; margin-top: 7px; border-radius: 50%; background: #72d9c4; }
+.status h2 { margin: 0 0 7px; font-size: 16px; }
+.status p { margin: 0; color: #a9bec0; line-height: 1.6; }
+footer { margin-top: 54px; color: #748e92; font-size: 12px; }
+
+.chess-page { width: min(100% - 32px, 1120px); margin: 0 auto; padding: 40px 0 64px; }
+.back-link { color: #8ee4d3; font-size: 14px; text-decoration: none; }
+.back-link:hover { color: #fff; text-decoration: underline; }
+.chess-header { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin: 42px 0 28px; }
+.chess-header h1 { margin: 12px 0; font-size: clamp(38px, 6vw, 58px); }
+.chess-status { color: #8ee4d3; min-height: 24px; }
+.chess-controls { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px; }
+.chess-controls label { display: grid; gap: 6px; color: #9eb6ba; font-size: 12px; }
+.chess-controls select, .chess-controls button {
+  min-height: 42px; border: 1px solid #31525a; border-radius: 10px;
+  background: #10242b; color: #eefafa; padding: 0 12px; font: inherit;
+}
+.chess-controls button { cursor: pointer; }
+.chess-controls button:hover:not(:disabled), .chess-controls select:focus-visible, .chess-controls button:focus-visible {
+  outline: 2px solid #72d9c4; outline-offset: 2px;
+}
+.chess-controls button:disabled { opacity: .45; cursor: not-allowed; }
+.chess-layout { display: grid; grid-template-columns: minmax(0, 680px) minmax(220px, 1fr); gap: 24px; align-items: start; }
+.board { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); aspect-ratio: 1; overflow: hidden; border: 8px solid #11252c; border-radius: 16px; box-shadow: 0 25px 70px #0008; }
+.square { display: grid; place-items: center; position: relative; aspect-ratio: 1; border: 0; padding: 0; cursor: pointer; }
+.square.light { background: #d5d7c6; }
+.square.dark { background: #47796f; }
+.square.selected { box-shadow: inset 0 0 0 4px #f5ce70; }
+.square.target::after { content: ""; width: 22%; height: 22%; border-radius: 50%; background: #132f31aa; }
+.square.target:has(.piece)::after { position: absolute; inset: 3px; width: auto; height: auto; border: 4px solid #f5ce70; background: transparent; }
+.square:focus-visible { z-index: 1; outline: 4px solid #76e1cf; outline-offset: -4px; }
+.square:disabled { cursor: default; }
+.piece { z-index: 1; font-family: "Segoe UI Symbol", "Noto Sans Symbols 2", serif; font-size: clamp(26px, 6vw, 64px); line-height: 1; user-select: none; }
+.white-piece { color: #fffdf0; text-shadow: 0 2px 4px #15201e, 0 0 2px #111; }
+.black-piece { color: #14201e; text-shadow: 0 1px 1px #edf5dd; }
+.game-notes { border: 1px solid #24424a; border-radius: 16px; background: #0c1d25; padding: 22px; }
+.game-notes h2 { margin: 0 0 10px; font-family: Georgia, serif; font-size: 24px; }
+.game-notes h3 { margin: 28px 0 12px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
+.game-notes p { color: #a9bec0; font-size: 14px; line-height: 1.65; }
+.move-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; max-height: 300px; overflow: auto; padding-left: 20px; color: #edf4f4; }
+.move-list span, .muted { color: #748e92; }
+.experiment-link { display: inline-flex; gap: 12px; align-items: center; margin-top: 32px; color: #8ee4d3; font-weight: 700; text-decoration: none; }
+.experiment-link:hover { color: white; text-decoration: underline; }
+@media (max-width: 760px) {
+  .chess-header { align-items: start; flex-direction: column; }
+  .chess-layout { grid-template-columns: 1fr; }
+  .board { border-width: 5px; border-radius: 10px; }
+  .chess-controls { align-items: flex-end; }
+}

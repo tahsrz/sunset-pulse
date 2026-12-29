@@ -1,0 +1,23 @@
+{
+  "formId": "IABS 1-2",
+  "effectiveDate": "2026-01-01",
+  "pdfPath": "/compliance/tahsin-reza-real-broker-iabs.pdf",
+  "templateUrl": "https://support.therealbrokerage.com/hc/en-us/article_attachments/37477609998359",
+  "templateSha256": "2e2534d6528fd7e6be4918bcb954a33be53234c50cf468d7bf6ba102bc39c8bc",
+  "brokerage": {
+    "name": "Real Broker, LLC", "license": "9003138",
+    "email": "support@therealbrokerage.com", "phone": "855-450-0442"
+  },
+  "designatedBroker": {
+    "name": "Michael Yarrito", "license": "0491108",
+    "email": "txbroker@therealbrokerage.com", "phone": "855-450-0442"
+  },
+  "supervisor": {
+    "name": "Michael Yarrito", "license": "0491108",
+    "email": "txbroker@therealbrokerage.com", "phone": "855-450-0442"
+  },
+  "agent": {
+    "name": "Tahsin Reza", "license": "847789",
+    "email": "tahsin.reza817@gmail.com", "phone": "817-980-5953"
+  }
+}

@@ -51,6 +51,8 @@ function request(body: unknown = validPayload, headers: Record<string, string> =
 beforeEach(() => {
   vi.clearAllMocks();
   mocks.offer.mockResolvedValue(null);
+  // This suite covers open-intake behaviour; the closed state is in seller-intake-pause.test.ts.
+  vi.stubEnv('PULSE_PUBLIC_SELLER_INTAKE_ENABLED', 'true');
   vi.stubEnv('KELLER_WESTLAKE_AGENT_SITE', 'taz');
   vi.stubEnv('SELLER_GUIDED_INTAKE_ENABLED', undefined);
   vi.stubEnv('NODE_ENV', 'test');
