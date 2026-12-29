@@ -1,4 +1,5 @@
 # Keep the seller release packet's raw-byte fingerprints stable across checkouts.
+apps/pulse/public/compliance/*.pdf binary
 apps/pulse/supabase/migrations/20261006130000_platform_connector_health_job_read_model.sql text eol=lf
 apps/pulse/supabase/migrations/20261006140000_platform_connector_health_audit_read_model.sql text eol=lf
 apps/pulse/supabase/migrations/20261006150000_seller_video_publication_records.sql text eol=lf

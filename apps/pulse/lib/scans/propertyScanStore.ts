@@ -541,7 +541,7 @@ export async function persistPropertyScanReconstructionIntent(
         },
       },
     ],
-    { new: true },
+    { new: true, updatePipeline: true },
   ).lean() as any;
   if (!record) return null;
   const savedIntent = (record.reconstructionIntents || []).find((candidate: any) => candidate.operationKey === intent.operationKey);

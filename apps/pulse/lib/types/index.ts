@@ -1,3 +1,5 @@
+import type { PublicListingFacts } from '@/lib/data/publicListingContract';
+
 export interface CartItem {
   _id?: string;
   id?: string;
@@ -53,9 +55,14 @@ export interface Property {
   rv_length?: number;
   hookups?: {
     electric: string;
+    water?: boolean;
+    sewer?: boolean;
   };
   listing_brokerage?: string;
   mls_number?: string;
+  mls_id?: string;
+  listing_status?: string;
+  facts?: PublicListingFacts;
 }
 export interface Lead {
   _id: string;
