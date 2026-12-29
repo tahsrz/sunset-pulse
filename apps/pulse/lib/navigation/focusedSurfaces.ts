@@ -14,6 +14,8 @@ const operatorSurfacePrefixes = [
 ];
 
 const standaloneSurfacePrefixes = [
+  '/books/',
+  '/admin/flipbooks',
   '/abidan/war-room',
   '/register',
   '/scythe',

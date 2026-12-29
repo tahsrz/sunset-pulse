@@ -29,7 +29,7 @@ This README is the repository entry point, not a live deployment report. A route
 
 Open **Browse all app paths** in Agent Console (`/agent`) or Command Center (`/command-center`). Where the global navbar is present, **Ctrl/Cmd+K** searches the same catalog by feature, path, section, and access note.
 
-The inventory covers **130 page route patterns and 5 non-API handlers**. It excludes APIs under `/api/*`, static assets, and framework metadata endpoints. Parallel slots under `/jamie-vibes` and the intercepted TAH modal reuse their parent or canonical URLs; they are not additional paths.
+The inventory covers **132 page route patterns and 5 non-API handlers**. It excludes APIs under `/api/*`, static assets, and framework metadata endpoints. Parallel slots under `/jamie-vibes` and the intercepted TAH modal reuse their parent or canonical URLs; they are not additional paths.
 
 How to read the directory:
 
@@ -58,6 +58,7 @@ How to read the directory:
 | `/seller-plan/start` | Guided seller request | Start from the seller plan when guided intake is enabled. |
 | `/seller-plan/preview` | Guided seller prototype | Development preview with example data. |
 | `/buyer-plan/start` | Guided buyer request | Start from Explorer when guided buyer intake is enabled. |
+| `/books/[token]` | Shared flipbook | Anyone with an active link can read the published version. |
 | `/property-profile/[token]` | Shared property profile | Open a current share link from the owner. |
 | `/how-it-works` | How Sunset Pulse Works | Public entry; Overview of the platform and its main-site features. |
 | `/neighborhoods` | Keller / Westlake neighborhood guides | Public entry; Reviewed repository-backed guides with official sources and explicit unknowns. |
@@ -239,6 +240,7 @@ How to read the directory:
 | `/admin/profit` | Profit controls | Operator access; Realtor role alone is not sufficient. |
 | `/admin/intelligence` | Intelligence configuration | Administrative screen |
 | `/admin/prompts` | Prompt configuration | Administrative screen |
+| `/admin/flipbooks` | Share flipbooks | Marketing administrators publish a finished Folio HTML export and manage its client link. |
 | `/admin/marketing` | Marketing | Administrative screen |
 | `/admin/marketing/readiness` | Marketing content readiness | Administrative screen. Review publication requirements. |
 | `/admin/pulse` | Pulse operations | Administrative screen |
