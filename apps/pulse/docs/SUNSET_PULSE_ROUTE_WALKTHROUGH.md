@@ -48,6 +48,7 @@ This **spoken demo script** follows `lib/navigation/routeCatalog.ts` and covers 
 | `/seller-plan/start` | Guided intake enabled | “This guides the seller through a property and timing questionnaire.” | Start from the seller plan. |
 | `/seller-plan/preview` | Development | “Use sample details to walk through the prototype.” | Open in development. |
 | `/buyer-plan/start` | Guided buyer intake enabled | “This collects a request for help finding a home.” | Start from Explorer. |
+| `/books/[token]` | Active share link | “Open the flipbook, follow a link, or tap a page to turn it.” | Use a current sample link. |
 | `/property-profile/[token]` | Active share link | “This shows the version the agent reviewed and shared.” | Use a link from a fictional Seller Case. |
 | `/how-it-works` | Public entry | “This explains how the main property, local research, seller and Atlas features fit together.” | Open `/how-it-works` or follow the footer link. |
 | `/neighborhoods` | Public entry | “These are reviewed Keller / Westlake guides with citations and clearly marked address-specific unknowns.” | Open `/neighborhoods`. |
@@ -208,6 +209,7 @@ This **spoken demo script** follows `lib/navigation/routeCatalog.ts` and covers 
 | `/admin/profit` | Operator | “This is the operator profit-control surface, separate from a realtor's private manual business ledger.” | Open `/admin/profit`. Realtor role alone is not sufficient. |
 | `/admin/intelligence` | Admin | “This is administrative intelligence configuration, not ordinary visitor search.” | Open `/admin/intelligence`.  |
 | `/admin/prompts` | Admin | “This is administrative prompt configuration. Do not expose secrets or private prompts in a public recording.” | Open `/admin/prompts`.  |
+| `/admin/flipbooks` | Marketing admin | “Import an exported Folio HTML file and publish the approved pages.” | Demonstrate using a public sample. |
 | `/admin/marketing` | Admin | “This is the administrative marketing surface. Demonstrate drafts, not unapproved sends.” | Open `/admin/marketing`.  |
 | `/admin/marketing/readiness` | Admin | “Review publication requirements for marketing content.” | Open from Marketing Content. |
 | `/admin/pulse` | Admin | “This is administrative Pulse operations.” | Open `/admin/pulse`.  |
